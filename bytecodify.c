@@ -113,7 +113,7 @@ void bytecodify_infix_expression(bytecode_state *state, infix_node infix) {
 
 }
 
-bytecode_snippet bytecodify_function_declaration(symbol_table *parent_symbols, function_node function){
+bytecode_snippet bytecodify_function_declaration(symbol_table *parent_symbols, function_node function) {
     bytecode_snippet snippet = bytecode_snippet_alloc();
     bytecode_state state = {
         .snippet = &snippet,
